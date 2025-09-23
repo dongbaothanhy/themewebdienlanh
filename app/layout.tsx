@@ -1,13 +1,11 @@
 import './globals.css';
 import '@/node_modules/react-modal-video/scss/modal-video.scss';
-import TopBar from './components/TopBar/index';
-import Navbar from './components/Navbar/index';
-import Footer from './components/Footer/index';
-import WhatsAppButton from './components/WhatsAppButton/index';
 import Analytics from './components/Analytics/index';
 import ErrorBoundary from './components/ErrorBoundary/index';
 import SEOOptimizations from './components/SEOOptimizations/index';
 import PerformanceMonitor from './components/PerformanceMonitor/index';
+import { HomeContentProvider } from './components/HomeContentProvider';
+import AppShell from './components/AppShell';
 
 
 export const metadata = {
@@ -84,18 +82,11 @@ export default function RootLayout({
       <body>
         <Analytics />
         <PerformanceMonitor />
-        <ErrorBoundary>
-          <a href="#main-content" className="skip-link">
-            Chuyển đến nội dung chính
-          </a>
-          <TopBar />
-          <Navbar />
-          <main id="main-content">
-            {children}
-          </main>
-          <Footer />
-          <WhatsAppButton />
-        </ErrorBoundary>
+        <HomeContentProvider>
+          <ErrorBoundary>
+            <AppShell>{children}</AppShell>
+          </ErrorBoundary>
+        </HomeContentProvider>
       </body>
     </html>
   )
