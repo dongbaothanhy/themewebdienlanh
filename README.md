@@ -5,6 +5,7 @@ Website dịch vụ điện lạnh chuyên nghiệp tại Bình Phước, Đồn
 ## 🎆 Tính Năng
 
 ### 📱 Core Features
+
 - **Responsive Design** - Tối ưu cho mọi thiết bị
 - **SEO Optimized** - Structured data, meta tags, sitemap
 - **Performance Optimized** - Lazy loading, image optimization
@@ -13,6 +14,7 @@ Website dịch vụ điện lạnh chuyên nghiệp tại Bình Phước, Đồn
 - **Error Monitoring** - Tự động theo dõi lỗi
 
 ### 🛠️ Business Features
+
 - **Contact Forms** - Biểu mẫu liên hệ thông minh
 - **WhatsApp Integration** - Nút chat nhanh
 - **Phone Call Tracking** - Theo dõi cuộc gọi
@@ -21,6 +23,7 @@ Website dịch vụ điện lạnh chuyên nghiệp tại Bình Phước, Đồn
 - **Location Coverage** - Hiển thị khu vực phục vụ
 
 ### 📊 Technical Features
+
 - **Next.js 14** - App Router, Server Components
 - **TypeScript** - Type safety
 - **Tailwind CSS** - Utility-first styling
@@ -31,6 +34,7 @@ Website dịch vụ điện lạnh chuyên nghiệp tại Bình Phước, Đồn
 ## 🚀 Quick Start
 
 ### Prerequisites
+
 - Node.js 18+
 - npm/yarn/pnpm
 
@@ -102,11 +106,13 @@ NEXT_PUBLIC_BUSINESS_EMAIL=thanhtupy@gmail.com
 ## 📊 Performance Metrics
 
 ### Core Web Vitals Targets
+
 - **LCP** < 2.5s
 - **FID** < 100ms
 - **CLS** < 0.1
 
 ### Optimization Features
+
 - Image optimization (WebP/AVIF)
 - Lazy loading components
 - Code splitting
@@ -149,5 +155,8 @@ This project is licensed under the MIT License.
 ## 👤 Support
 
 Nếu có vấn đề kỹ thuật, vui lòng liên hệ:
+
 - Email: thanhtupy@gmail.com
 - Phone: 0393.643.137
+  Khi tạo component admin mới, chỉ dùng Tailwind utilities và class tự định nghĩa trong .admin-styles.css với tiền tố .admin-container ....
+  Tránh dùng biến var(--...) của trang ngoài; nếu cần biến màu/spacing riêng cho admin, khai báo trực tiếp trong admin-styles.css dưới html.admin-layout.
