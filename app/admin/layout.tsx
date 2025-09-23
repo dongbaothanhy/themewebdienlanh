@@ -1,5 +1,5 @@
 import "./admin-styles.css";
-import AdminThemeClient from "./AdminThemeClient.tsx";
+import AdminThemeClient from "./AdminThemeClient";
 
 export const metadata = {
   title: "Admin CMS - Điện Lạnh Thanh Tú",
