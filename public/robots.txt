@@ -1,0 +1,49 @@
+# Robots.txt for Điện Lạnh Thanh Tú
+# https://dienlanhthanhtu.com
+
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /_next/
+Disallow: /admin/
+Crawl-delay: 1
+
+# AI Crawlers - Block to prevent content scraping
+User-agent: GPTBot
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
+
+User-agent: Claude-Web
+Disallow: /
+
+User-agent: ChatGPT-User
+Disallow: /
+
+User-agent: PerplexityBot
+Disallow: /
+
+# Allow important crawlers
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 1
+
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 1
+
+User-agent: facebookexternalhit
+Allow: /
+
+# Sitemaps
+Sitemap: https://dienlanhthanhtu.com/sitemap.xml
+
+# Host directive
+Host: https://dienlanhthanhtu.com

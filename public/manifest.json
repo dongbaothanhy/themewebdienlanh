@@ -1,0 +1,25 @@
+{
+  "name": "Điện Lạnh Thanh Tú - Dịch vụ Điện Lạnh Chuyên Nghiệp",
+  "short_name": "Điện Lạnh Thanh Tú",
+  "description": "Dịch vụ điện lạnh, nước nóng năng lượng mặt trời và điện dân dụng chuyên nghiệp tại Bình Phước, Đồng Xoài, Đồng Phú",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#03050d",
+  "theme_color": "#BD24DF",
+  "orientation": "portrait-primary",
+  "lang": "vi",
+  "scope": "/",
+  "icons": [
+    {
+      "src": "/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/favicon.ico",
+      "sizes": "16x16 32x32",
+      "type": "image/x-icon"
+    }
+  ],
+  "categories": ["business", "utilities"]
+}

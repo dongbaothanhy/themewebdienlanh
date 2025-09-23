@@ -1,0 +1,17 @@
+/* Footer text override - only for light mode */
+:not(.dark) .footer-container * {
+  color: white !important;
+}
+
+:not(.dark) .footer-container h3,
+:not(.dark) .footer-container h4,
+:not(.dark) .footer-container p,
+:not(.dark) .footer-container a,
+:not(.dark) .footer-container span {
+  color: white !important;
+}
+
+/* Keep dark mode colors intact */
+.dark .footer-container * {
+  color: inherit;
+}
